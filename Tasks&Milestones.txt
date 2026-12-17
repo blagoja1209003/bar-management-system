@@ -1,0 +1,78 @@
+Milestone 1: Design Phase (Architecture, Data and API Contracts)
+ 
+Task 1.1: System Architecture & Real-Time Research (za dvajcata)
+	Subtask 1: Define the exact User Flows (USER_FLOWS.md). (e.g., Order arrives -> Routed to Tablet -> Tap Employee -> Tap Complete). Also draw them visually on FIGMA or Draw.io
+	Subtask 2: Research & define all technologies used (like the real-time technology (WebSockets/Socket.io vs. Long Polling) for the tablets) Document the decisions and why.
+ 
+Task 1.2: Database Design (Assignee: Blagoja)
+	Subtask 1: Create DATA_MODEL.md. Define entities: Employee (Role: Cocktail/Coffee), Table, Order, OrderItem (Type, Status), Review. Visualize on FIGMA
+	Subtask 2: Define relationships (e.g., One Order has Many OrderItems; One Review links to an OrderItem and a Table). 
+ 
+Task 1.3: API Contract Definition (Assignee: Nikola)
+	Subtask 1: Create API_CONTRACT.md. Define REST endpoints (e.g., POST /api/orders, GET /api/tables/:id/items, POST /api/reviews). Visualize on FIGMA
+	Subtask 2: Define the real-time event payloads (What exact JSON does the server send to the tablet when a coffee is ordered?).
+ 
+Task 1.4: UI Wireframing (Assignee: Blagoja)
+	Subtask 1: Wireframe the Tablet UI (Employee selection screen -> Active Orders screen). FIGMA
+	Subtask 2: Wireframe the Mobile Review UI (Scan QR -> See Items -> Leave Rating/Comment).
+	Subtask 3: Wireframe the Admin Analytics Dashboard.
+ 
+---
+ 
+Milestone 2: Project Setup & "Walking Skeleton" (The "Prepare" Phase)
+Goal: Initialize repositories, setup Prisma, and prove the frontend can talk to the backend.
+ 
+Task 2.1: Backend Initialization (Assignee: Nikola)
+	Subtask 1: Init Node.js, Express, and Prisma.
+	Subtask 2: Translate Blagoja's DATA_MODEL.md into schema.prisma and run the initial MySQL migration.
+	Subtask 3: Create a simple GET /api/health route. Setup basic CORS and .env.example files.
+Task 2.2: Frontend Initialization (Assignee: Blagoja)
+	Subtask 1: Init React (via Vite) for the Tablet App. Set up folder structure (components, pages, services).
+	Subtask 2: Init the Review Web App (React/Next/HTML - developer's choice).
+	Subtask 3: Fetch /api/health from the React app and display "OK" on screen to prove connection (Smoke Test).
+ 
+---
+ 
+Milestone 3: Vertical Slice 1 - Tablet Workflow & Order Routing
+Goal: Build the core operational loop. An order is placed, it appears on the correct tablet, and an employee completes it.
+ 
+Task 3.1: Backend Order Logic & Real-time Emitter (Assignee: Nikola)
+	Subtask 1: Build an endpoint/script to simulate incoming orders (since POS integration isn't mentioned, we need a way to create orders).
+	Subtask 2: Build logic to split an order. Send COFFEE items to the coffee room, COCKTAIL items to the bar via the chosen real-time tech (Sockets/Polling).
+	Subtask 3: Build the rest of the logic functions and routes that were previously defined for the ordering system
+Task 3.2: Tablet UI Implementation (Assignee: Blagoja)
+	Subtask 1: Build the "Select User" screen (Simple tap-to-select profile, saves ID to local state/context).
+	Subtask 2: Build the "Device Role" toggle (Is this tablet listening for Coffee or Cocktails?).
+	Subtask 3: Build the active orders UI. Render incoming items from the real-time connection.
+	Subtask 4: Build the rest of the previously defined frontend pages and behaviors
+Task 3.3: Connect the "COMPLETE" button from frontend to backend (za dvajcata) (prviot connection test)
+ 
+---
+ 
+Milestone 4: Vertical Slice 2 - The QR Review System
+Goal: Customers scan a QR code, see what they drank, and leave a review.
+ 
+Task 4.1: Backend Review API (Assignee: Nikola)
+	Subtask 1: Build all the APIs related to getting the table/posting a review ETC.
+Task 4.2: Customer Review UI (Assignee: Blagoja)
+	Subtask 1: Build dynamic routing (e.g., /table/:tableId) to read the table number from the URL/ fetching displaying ordered items/ review form and connect it to the post api and rest of the defined apis
+ 
+---
+ 
+Milestone 5: Vertical Slice 3 - Admin Analytics
+Goal: The bar owner can see how the business is doing.
+ 
+Task 5.1: Analytics Endpoints (Assignee: Nikola)
+Task 5.2: Admin Dashboard UI (Assignee: Blagoja)
+ 
+---
+ 
+Milestone 6: Security, Polish & Launch Readiness (Verify & Release)
+Goal: Secure the app, prevent abuse, and prepare for deployment. (Referencing PDF Chapter 15).
+ 
+Task 6.1: Backend Security Hardening (Assignee: Nikola)
+(kako cors, helmet, rate limiting ETC, RESEARCH I CHECK)
+Task 6.2: Frontend Polish & UX (Assignee: Blagoja)
+(kako loading spineri, pravilni erori, responsivity RESEARCH I CHECK for what else)
+Task 6.3: End-to-End System Test (dvajcata zaedno)
+	Subtask 1: Run a full simulation. Create Order -> Appears on Tablet -> Tap Complete -> Scan QR -> Leave Review -> Check Admin Panel. Fix any bugs found.

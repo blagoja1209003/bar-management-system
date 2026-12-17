@@ -1,0 +1,746 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="zHN_7TEihttAI-YkbZ9Z">
+    <mxGraphModel dx="3500" dy="3500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-42" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-117" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-254" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-255">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="459.9999999999998" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-260" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;" target="q18MVlNDVJwmYE2zkTEL-258">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-3" parent="1" style="whiteSpace=wrap;html=1;" value="ESTABLISHMENT" vertex="1">
+          <mxGeometry height="40" width="180" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-124" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-120">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-306" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-304">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="730" />
+              <mxPoint x="790" y="-290" />
+            </Array>
+            <mxPoint x="660" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-4" parent="1" style="whiteSpace=wrap;html=1;" value="EMPLOYEE" vertex="1">
+          <mxGeometry height="40" width="120" x="325" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-250" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-248">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-7" parent="1" style="whiteSpace=wrap;html=1;" value="MENU_ITEM" vertex="1">
+          <mxGeometry height="40" width="140" x="-190" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-24" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-122" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-119">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320.04" y="450" />
+              <mxPoint x="320.04" y="370" />
+            </Array>
+            <mxPoint x="320" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-244" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-245">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="117.5" y="330" />
+              <mxPoint x="-180" y="330" />
+            </Array>
+            <mxPoint x="-180" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-278" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-279">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="50" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-8" parent="1" style="whiteSpace=wrap;html=1;" value="TABLET" vertex="1">
+          <mxGeometry height="40" width="130" x="85" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-28" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-9" parent="1" style="whiteSpace=wrap;html=1;" value="WORK_SESSION" vertex="1">
+          <mxGeometry height="60" width="120" x="325" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-220" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-221">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-120.05" y="550.05" />
+              <mxPoint x="-819.95" y="550.05" />
+              <mxPoint x="-819.95" y="220.05" />
+            </Array>
+            <mxPoint x="-790" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-257" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-258">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-119.95" y="570.05" />
+              <mxPoint x="260.05" y="570.05" />
+            </Array>
+            <mxPoint x="260" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-299" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-293">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-370" y="630" />
+              <mxPoint x="-370" y="187.54" />
+              <mxPoint x="-200" y="187.54" />
+              <mxPoint x="-200" y="-260" />
+            </Array>
+            <mxPoint x="-450" y="-240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-14" parent="1" style="whiteSpace=wrap;html=1;" value="BAR_ORDER" vertex="1">
+          <mxGeometry height="30" width="120" x="-180" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="365" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-107" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-116" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-19" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="365" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-55" parent="1" style="whiteSpace=wrap;html=1;" value="STATION_TICKET" vertex="1">
+          <mxGeometry height="35" width="120" x="-180" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#2D7600;fillColor=#60a917;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="LEGEND" vertex="1">
+          <mxGeometry height="60" width="440" x="-420" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-85" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-86">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-180" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="-410" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-83" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="-390" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-93" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-90" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-84" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="80" width="120" x="-410" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#3700CC;fillColor=#6a00ff;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="TABLE" vertex="1">
+          <mxGeometry height="30" width="60" x="-150" y="1265" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#001DBC;fillColor=#0050ef;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="CONNECTION" vertex="1">
+          <mxGeometry height="30" width="100" x="-150" y="1365" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-89" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.167;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-90" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#3A5431;fillColor=#6d8764;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="M:N CONNECTION NAME" vertex="1">
+          <mxGeometry height="40" width="140" x="-210" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-103" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-97" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-104" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-94" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="365" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-99" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-100" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-96" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-95" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="365" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-96" parent="1" style="whiteSpace=wrap;html=1;" value="EMPLOYEE_ROLE" vertex="1">
+          <mxGeometry height="40" width="120" x="325" y="832.5" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-97" parent="1" style="whiteSpace=wrap;html=1;" value="ROLE" vertex="1">
+          <mxGeometry height="40" width="120" x="325" y="1005" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-127" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-120" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-105" parent="1" style="whiteSpace=wrap;html=1;" value="TABLET_STATION_ASSIGNMENT" vertex="1">
+          <mxGeometry height="60" width="210" x="480" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-119" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="480" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-120" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="565" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-123" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-119" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.558;entryY=-0.018;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-105">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-129" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-130" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-105" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500.04" y="535.04" />
+              <mxPoint x="530.04" y="535.04" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-128" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="480" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-140" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-139" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-158" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="q18MVlNDVJwmYE2zkTEL-157">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-285" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-286">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-330" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-133" parent="1" style="whiteSpace=wrap;html=1;" value="MENU_CATEGORY" vertex="1">
+          <mxGeometry height="60" width="120" x="-180" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-289" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-134" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-290">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="177.55" y="890.09" />
+              <mxPoint x="750.09" y="890.09" />
+              <mxPoint x="750.09" y="-139.91" />
+            </Array>
+            <mxPoint x="750" y="-90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-134" parent="1" style="whiteSpace=wrap;html=1;" value="ROUTING_RULE" vertex="1">
+          <mxGeometry height="60" width="155" x="100" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-165" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-166">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-740" y="130" />
+              <mxPoint x="-740" y="740" />
+            </Array>
+            <mxPoint x="-360" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-281" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-135" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-282">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="130" />
+              <mxPoint x="800" y="860" />
+            </Array>
+            <mxPoint x="660" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-135" parent="1" style="whiteSpace=wrap;html=1;" value="STATION" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-137" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-135" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-138" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-105" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="430" />
+              <mxPoint x="640" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-136" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="620" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-141" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-139" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-140" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-143" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-144" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-134" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-142" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-147" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-149" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="q18MVlNDVJwmYE2zkTEL-134">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="1060" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-155" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-149" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-135">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="1090" as="sourcePoint" />
+            <mxPoint x="820" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-149" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="560" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-159" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-157" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.946;entryY=0.039;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-134">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-157" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="30" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-163" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-164" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-161" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-55" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-161" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-140" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-167" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-166" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-55">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-220" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-166" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-350" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-175" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-176">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-700" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-249" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-169" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-248">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-400" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-169" parent="1" style="whiteSpace=wrap;html=1;" value="ORDER_LINE" vertex="1">
+          <mxGeometry height="40" width="140" x="-495" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-172" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-173" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-171" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-169" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-171" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-300" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-181" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-174" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-180">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-370.0000000000002" y="935" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-174" parent="1" style="whiteSpace=wrap;html=1;" value="STATION_TICKET_LINE" vertex="1">
+          <mxGeometry height="50" width="160" x="-600" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-179" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-176" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-174">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-620.0000000000002" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-176" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-720" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-182" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-180" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-55">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-240.00000000000023" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-180" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-320" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-206" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-205" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-207">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-217" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-205" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-213">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450.1" y="210" />
+              <mxPoint x="450.1" y="-30" />
+            </Array>
+            <mxPoint x="390" y="-30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-205" parent="1" style="whiteSpace=wrap;html=1;" value="BAR_TABLE" vertex="1">
+          <mxGeometry height="60" width="120" x="285" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-208" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-207" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-207" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="130" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-213" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-120" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-219" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-218" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-213" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-218" parent="1" style="whiteSpace=wrap;html=1;" value="REVIEW" vertex="1">
+          <mxGeometry height="40" width="140" x="-370" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-222" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-221" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-218">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-749.95" y="200.05" />
+              <mxPoint x="-749.95" y="-69.95" />
+              <mxPoint x="-369.95" y="-69.95" />
+            </Array>
+            <mxPoint x="-780" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-221" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-810" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-224" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-223" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.476;entryY=-0.064;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-226">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-20" y="749.9999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-223" parent="1" style="whiteSpace=wrap;html=1;" value="WORKFLOW_EVENT" vertex="1">
+          <mxGeometry height="60" width="120" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-227" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-226" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-226" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-30" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-230" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-228" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-228" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="215" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-229" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-228" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-223">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-236" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-231" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-237">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-239" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-231" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-240">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="260" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-231" parent="1" style="whiteSpace=wrap;html=1;" value="TICKET_RESPONSIBILITY" vertex="1">
+          <mxGeometry height="60" width="160" x="-220" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-233" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-232" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-231" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-235" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-232" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-50" y="530" />
+              <mxPoint x="-50" y="655" />
+              <mxPoint x="-40" y="655" />
+              <mxPoint x="-40" y="768.8" />
+            </Array>
+            <mxPoint x="-90" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-232" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-160" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-238" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-237" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0.072;entryY=0.083;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-237" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-243" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-240" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-240" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="270" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-247" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-245" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-231">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-245" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-248" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-355" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-252" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-251" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-253" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-251" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-135">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-251" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="470" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-256" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-255" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-255" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="440" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-258" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="240" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-276" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-275" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-277" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-275" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;curved=1;" target="q18MVlNDVJwmYE2zkTEL-223">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="730" />
+              <mxPoint x="200" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-275" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="220" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-280" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-279" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-223" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-279" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="30" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-282" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="590" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-284" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-282" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.842;entryY=1.079;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" target="q18MVlNDVJwmYE2zkTEL-223">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="900" />
+              <mxPoint x="101" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-288" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-286" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-286" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="-290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-291" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-290" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-290" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="650" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-292" parent="1" style="whiteSpace=wrap;html=1;" value="INPUT_EVENT" vertex="1">
+          <mxGeometry height="60" width="120" x="-10" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-297" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-293" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="q18MVlNDVJwmYE2zkTEL-292" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-293" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-160" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-296" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-294" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-292">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-298" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-294" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-50" y="290" />
+            </Array>
+            <mxPoint x="-50" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-294" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="-70" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-300" parent="1" style="whiteSpace=wrap;html=1;" value="AUDIT_EVENT" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-303" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-301" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-300">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="-289.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-301" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="1:N" vertex="1">
+          <mxGeometry height="40" width="40" x="120" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-302" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-301" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.099;entryY=0.009;entryDx=0;entryDy=0;entryPerimeter=0;" target="q18MVlNDVJwmYE2zkTEL-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-305" edge="1" parent="1" source="q18MVlNDVJwmYE2zkTEL-304" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="q18MVlNDVJwmYE2zkTEL-300">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q18MVlNDVJwmYE2zkTEL-304" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="N:1" vertex="1">
+          <mxGeometry height="40" width="40" x="470" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-catalog-header" parent="1" vertex="1" value="&lt;div&gt;&lt;b&gt;PHYSICAL TABLE CATALOG — PLAIN-LANGUAGE EXPLANATION&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;font-weight:normal;&quot;&gt;For every table: what it means, why it is separate, what each column is for, how it connects, and which rule protects the data.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fillColor=#1f4e78;fontColor=#ffffff;strokeColor=#17365d;strokeWidth=2;">
+          <mxGeometry x="-920" y="1570" width="1780" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-conventions" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;HOW TO READ THE TABLE EXPLANATIONS&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&amp;#8226; PK = the row's unique ID. FK = a field pointing to another table. NN = a value is required. UQ = duplicates are rejected. NULL = unknown or not applicable.&lt;/div&gt;&lt;div&gt;&amp;#8226; UUID is an internal identifier. TIMESTAMPTZ is an exact timestamp stored in UTC. JSON/JSONB stores structured source or context data.&lt;/div&gt;&lt;div&gt;&amp;#8226; “Current-state” tables may be updated so screens and queues are fast. INPUT_EVENT, WORKFLOW_EVENT, and AUDIT_EVENT are append-only evidence.&lt;/div&gt;&lt;div&gt;&amp;#8226; correlation_id is the same tracking ID copied across related records so one order/action can be followed through the system.&lt;/div&gt;&lt;div&gt;&amp;#8226; Deactivate configuration records instead of deleting anything referenced by history. Each bar uses its own PostgreSQL database and the same Prisma migrations.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;">
+          <mxGeometry x="-920" y="1660" width="1780" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-01" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;01 · ESTABLISHMENT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The settings row for this bar.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Even though Version 1 gives each bar its own database, the other rows still need one clear owner and one place for the bar's local-time rules.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN — permanent internal ID for the bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(50), NN, UQ — short stable code used by configuration and later deployments.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; name : VARCHAR(150), NN — name shown in the application and reports.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; iana_time_zone : VARCHAR(100), NN — local zone such as Europe/Skopje; it handles daylight-saving changes correctly.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; business_day_cutoff : TIME, NN — time when an overnight service day is considered finished.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — disables the bar without deleting history.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — creation and latest settings-change times, stored in UTC.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One ESTABLISHMENT has many employees, tablets, stations, work sessions, tables, orders, categories, rules, input events, audits, and reviews.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Those child rows carry establishment_id so a query can never accidentally cross a bar boundary.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Keep one row in this database for Version 1. Reuse the same schema in a separate database for another bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Store event times in UTC. Use the time zone and cutoff only when displaying time or deciding the business day.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Deactivate instead of deleting because old orders still need their bar context.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;">
+          <mxGeometry x="-920" y="1870" width="860" height="557" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-02" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;02 · EMPLOYEE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — One real person who can log in and perform permitted work.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — The project assumes every employee has a login, so Version 1 keeps login fields on the employee instead of adding a separate account table. Roles remain separate because one person may be a worker, analyst, and administrator.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — identifies the person and their bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; employee_number : VARCHAR(50), NN — stable staff reference; username : VARCHAR(80), NN, UQ — login name.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; first_name / last_name : VARCHAR(100), NN; display_name : VARCHAR(150), NN — legal/profile name and short tablet name such as Marc.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; email : VARCHAR(254), NULL, UQ when present — needed for management invitation, recovery, and reports.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; worker_credential_type : VARCHAR(20), NN — PIN or PASSWORD; worker_secret_hash : VARCHAR(255), NN — secure hash, never the raw secret.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; management_password_hash : VARCHAR(255), NULL — stronger management password hash when management access is allowed.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; management_access_status : VARCHAR(30), NN — NONE, PENDING, ACTIVE, LOCKED, or DISABLED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; failed_login_count : INTEGER, NN, default 0; locked_until : TIMESTAMPTZ, NULL — temporary protection after repeated failures.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; auth_version : INTEGER, NN, default 1 — increasing it makes all older signed tokens invalid.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; activation_token_hash / reset_token_hash : VARCHAR(255), NULL, with expiry times — one temporary activation and recovery link; raw tokens are never stored.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; last_login_at : TIMESTAMPTZ, NULL; status : VARCHAR(30), NN; created_at / updated_at : TIMESTAMPTZ, NN — support, availability, and history fields.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many EMPLOYEE rows belong to one ESTABLISHMENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One employee may have many role assignments, work sessions, tablet assignments, responsibility intervals, workflow actions, and audit actions.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Every active worker may work every active station in Version 1, so there is no worker-to-station eligibility table.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Passwords, PINs, and email tokens are stored only as hashes. Successful activation/recovery clears the temporary hash and creates an AUDIT_EVENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; A short-lived signed token is checked against status, auth_version, and current roles on every protected request; the token itself is not a database row.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Never delete a former employee's row because historical work must still show who acted.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;">
+          <mxGeometry x="0" y="1870" width="860" height="586" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-03" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;03 · ROLE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A named permission set such as WORKER, ADMINISTRATOR, or ANALYST.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — A role describes what someone may do. It is not a person, and keeping it separate avoids duplicating employee records when one person has several responsibilities.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN — role ID.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(40), NN, UQ — stable code used by backend permission checks.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; name : VARCHAR(100), NN; description : TEXT, NULL — readable name and explanation.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — prevents new use without deleting old assignments.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at : TIMESTAMPTZ, NN — creation time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One ROLE may appear in many EMPLOYEE_ROLE assignments.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Seed the known role codes through a database migration so every environment uses the same codes.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Disabling a role stops future/current permission use but keeps the historical assignment rows.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;">
+          <mxGeometry x="-920" y="2486" width="860" height="441" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-04" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;04 · EMPLOYEE_ROLE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The record saying which role an employee has and during which period.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — EMPLOYEE and ROLE have a many-to-many relationship: one employee can have several roles, and one role can belong to many employees. This bridge also preserves when access was granted or removed.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN — assignment ID.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; employee_id / role_id : UUID, FK, NN — person and granted role.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; granted_by_employee_id : UUID, FK, NULL — administrator who granted it; NULL is allowed only for secure first-time setup.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; granted_at : TIMESTAMPTZ, NN; revoked_at : TIMESTAMPTZ, NULL — active period; NULL revoked_at means active now.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; reason : TEXT, NULL — human explanation for the access decision.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many EMPLOYEE_ROLE rows point to one EMPLOYEE and one ROLE; the granting administrator points to EMPLOYEE separately.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Allow at most one active row for the same employee and role.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Revoke by setting revoked_at, never by deleting; also create an AUDIT_EVENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; The backend checks active role rows on every protected management action.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;">
+          <mxGeometry x="0" y="2486" width="860" height="528" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-05" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;05 · TABLET&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A physical shared tablet that the bar has registered and trusts.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — A device is not a person and is not permanently a Coffee or Drinks tablet. Keeping the device separate lets the bar reassign it while retaining which physical device performed an action.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — device and owning bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; device_code : VARCHAR(100), NN; display_name : VARCHAR(100), NN — stable code and friendly label.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; registration_key_hash : VARCHAR(255), NN — proves registration without saving the raw key.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; status : VARCHAR(30), NN — PENDING, ACTIVE, or REVOKED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; registered_at / last_seen_at / revoked_at : TIMESTAMPTZ, NULL — lifecycle and health times.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; revocation_reason : VARCHAR(200), NULL — why trust was removed.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — record history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many TABLET rows belong to one ESTABLISHMENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One tablet may have many historical station assignments, ticket responsibilities, and workflow events.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Only one active TABLET_STATION_ASSIGNMENT may exist for a tablet.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; A revoked tablet cannot start work or record worker actions.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Keep device history so an order can later be traced back to the tablet that accepted or finished it.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;">
+          <mxGeometry x="-920" y="3044" width="860" height="673" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-06" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;06 · WORK_SESSION&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The time period during which one employee is considered on shift.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Being on shift belongs to the person, not to one tablet. This lets Marc act from another registered tablet during a quick switch without pretending he started a second shift.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id / employee_id : UUID, FK, NN — session, bar, and worker.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; started_from_tablet_id / ended_from_tablet_id : UUID, FK, NULL — devices used to start/end when applicable.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; start_identity_method : VARCHAR(40), NN — USERNAME_PIN or USERNAME_PASSWORD.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; started_at : TIMESTAMPTZ, NN; ended_at : TIMESTAMPTZ, NULL — NULL ended_at means on shift now.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; end_reason : VARCHAR(200), NULL — normal end or security/recovery reason.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at : TIMESTAMPTZ, NN; correlation_id : UUID, NN — creation and tracing information.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many WORK_SESSION rows belong to one EMPLOYEE and ESTABLISHMENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One work session may support tablet assignments, responsibility intervals, and workflow events.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Allow at most one open work session for an employee in this bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Accept and Finish require an open session. Ending it immediately blocks later worker actions.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; This is operational on-shift history, not a future scheduled-shift table.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;">
+          <mxGeometry x="0" y="3044" width="860" height="644" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-07" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;07 · STATION&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A preparation queue such as Coffee or Drinks.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Stations are configuration rows rather than separate tables or code paths. The same workflow can therefore support another station later without redesigning the database.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — station and owning bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(50), NN, UQ within the bar — stable code such as COFFEE.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; name : VARCHAR(100), NN; description : TEXT, NULL — display and operating explanation.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; display_order : INTEGER, NN, default 0 — order shown in the UI.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — whether new work can be routed here.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — configuration history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One STATION may have many tablet assignments, routing rules, station tickets, and workflow events.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Do not deactivate a station while an active routing rule still sends work to it.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Old tickets retain station_id after deactivation so history still makes sense.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;">
+          <mxGeometry x="-920" y="3747" width="860" height="586" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-08" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;08 · TABLET_STATION_ASSIGNMENT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The current or historical statement: this tablet shows this station, with this worker as its default.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — TABLET is the physical device, STATION is the queue, and WORK_SESSION says who is on shift. This table joins those changing facts without permanently attaching any of them.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN — assignment ID.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; tablet_id / station_id / default_employee_id / work_session_id : UUID, FK, NN — device, queue, default worker, and their open shift.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; assigned_at : TIMESTAMPTZ, NN; ended_at : TIMESTAMPTZ, NULL — active period; NULL ended_at means current.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; end_reason : VARCHAR(200), NULL — why coverage changed or ended.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at : TIMESTAMPTZ, NN; correlation_id : UUID, NN — creation and tracing.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many assignments point to one TABLET, STATION, EMPLOYEE, and WORK_SESSION over time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One tablet can have only one active assignment, and one employee can be the active default on only one tablet.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; The work session must be open and belong to default_employee_id.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; A one-action quick switch does not change this row; Peter remains the default after Marc accepts one ticket.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;">
+          <mxGeometry x="0" y="3747" width="860" height="615" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-09" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;09 · BAR_TABLE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A physical customer table such as Table 7.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Orders and QR reviews need a stable internal table identity even if the POS sends a different label or no table information.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — table and owning bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(50), NN, UQ within the bar — stable internal code.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; display_name : VARCHAR(100), NN — label shown to staff and guests.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — whether it may be used for new activity.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; notes : TEXT, NULL — optional location/operations information.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — record history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One BAR_TABLE may be linked to many BAR_ORDER and REVIEW rows.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Deactivation stops new use but does not remove historical orders or reviews.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; The secure TABLE_QR_TOKEN lifecycle is future work; REVIEW still records the table context now.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;">
+          <mxGeometry x="-920" y="4392" width="860" height="528" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-10" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;10 · MENU_CATEGORY&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A reusable group such as Coffee, Cocktails, or Soft Drinks.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — A category lets one routing rule handle many items and gives analytics a stable grouping without hard-coding product names.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — category and bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(50), NN, UQ within the bar — stable internal code.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; name : VARCHAR(100), NN; description : TEXT, NULL — display and explanation.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — whether current items/rules may use it.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — configuration history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One category may contain many MENU_ITEM rows and may be used by many ROUTING_RULE rows.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Renaming a category changes current configuration only; received order text remains on ORDER_LINE and INPUT_EVENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Deactivate instead of deleting if old items or rules refer to it.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;">
+          <mxGeometry x="0" y="4392" width="860" height="528" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-11" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;11 · MENU_ITEM&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The bar's current internal record for a drink or preparation item.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — POS names can change or be unknown. An internal item gives routing and analytics a stable target while ORDER_LINE keeps the source wording that actually arrived.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — item and bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; menu_category_id : UUID, FK, NN — current category.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; code : VARCHAR(80), NN, UQ within the bar — stable internal code.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; name : VARCHAR(150), NN; description : TEXT, NULL — current display and explanation.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE — whether new mappings/rules may use it.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; version : INTEGER, NN, default 1 — rejects an edit made from stale screen data.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — configuration history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many items belong to one MENU_CATEGORY; one item may be used by routing rules and mapped from many ORDER_LINE rows.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Category and item must belong to the same establishment.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Changing the current item name never rewrites the source name, modifiers, quantity, or notes on old order lines.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;">
+          <mxGeometry x="-920" y="4950" width="860" height="586" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-12" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;12 · ROUTING_RULE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — A configuration rule that answers: which station prepares this item or category?&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Routing belongs in data rather than application code so the bar can change destinations without a software release and so every routed line can remember which rule was used.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — rule and bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; menu_item_id : UUID, FK, NULL; menu_category_id : UUID, FK, NULL — exact item or whole category to match.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; destination_station_id : UUID, FK, NN — station that receives the work.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_by_employee_id : UUID, FK, NN — administrator accountable for the rule.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; match_type : VARCHAR(20), NN — ITEM or CATEGORY; priority : INTEGER, NN — deterministic winner if rules overlap.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; is_active : BOOLEAN, NN, default TRUE; valid_from : TIMESTAMPTZ, NN; valid_to : TIMESTAMPTZ, NULL — active period.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; version : INTEGER, NN, default 1; created_at / updated_at : TIMESTAMPTZ, NN — safe edits and history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many rules belong to one ESTABLISHMENT and destination STATION.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; A rule points to either MENU_ITEM or MENU_CATEGORY and may be recorded on many STATION_TICKET_LINE rows.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; ITEM means menu_item_id is present and menu_category_id is empty; CATEGORY means the opposite.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; All referenced records must belong to the same bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Changing a rule creates AUDIT_EVENT; old routed lines keep the rule they used.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;">
+          <mxGeometry x="0" y="4950" width="860" height="731" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-13" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;13 · INPUT_EVENT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — One message received from the simulator, manual test tool, or future POS.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — The system must first record what arrived before changing orders. This provides duplicate protection, preserves the source payload, separates POS delay from bartender time, and makes failures explainable.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — input record and target bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; bar_order_id : UUID, FK, NULL — linked order after successful processing; NULL is valid for a rejected message.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_type : VARCHAR(30), NN; external_event_id : VARCHAR(200), NULL — SIMULATOR/MANUAL/later POS and its event reference.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; idempotency_key : VARCHAR(255), NN, UQ within bar/source — the same message cannot be applied twice.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; event_type : VARCHAR(50), NN; event_version : VARCHAR(80), NULL — created, updated, line cancelled, order cancelled, and optional source version.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; payload_json : JSON, NN — original canonical message kept for diagnosis and source-history checks.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_occurred_at : TIMESTAMPTZ, NULL; received_at : TIMESTAMPTZ, NN — source time versus Bar-System arrival time.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; processed_at : TIMESTAMPTZ, NULL; processing_status : VARCHAR(30), NN — RECEIVED, PROCESSED, REJECTED, or FAILED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; failure_code : VARCHAR(100), NULL; failure_reason : TEXT, NULL; retry_count : INTEGER, NN, default 0 — safe failure/retry information.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; correlation_id : UUID, NN; created_at : TIMESTAMPTZ, NN — trace and immutable insertion time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many input events belong to one bar and may point to one BAR_ORDER; one input event may cause several WORKFLOW_EVENT rows.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Store the original identity and payload append-only. Only controlled processing-status fields may advance.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; A rejected event creates no partial order or ticket rows.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Use received_at for Bar-System intake and keep source_occurred_at separate so integration delay is not blamed on workers.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;">
+          <mxGeometry x="-920" y="5711" width="860" height="847" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-14" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;14 · BAR_ORDER&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The current Bar-System record for one customer order or POS check.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — INPUT_EVENT is the history of messages; BAR_ORDER is the fast current summary the application needs. One order may contain lines for several stations.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — order and bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; bar_table_id : UUID, FK, NULL — physical table when known.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_type : VARCHAR(30), NN; external_order_id / external_check_reference : VARCHAR(200), NULL — source and its identifiers.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_table_reference : VARCHAR(150), NULL — exact table text supplied by the source.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_created_at / received_at : TIMESTAMPTZ, NN — source creation versus Bar-System arrival.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; business_date : DATE, NN — service day calculated using the bar's time zone and cutoff.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_status : VARCHAR(40), NN — source lifecycle; preparation_status : VARCHAR(40), NN — PENDING, IN_PROGRESS, COMPLETE, or CANCELLED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; last_source_version : VARCHAR(80), NULL; last_source_sequence : BIGINT, NULL — reject stale/out-of-order changes when supplied.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; version : INTEGER, NN, default 1 — concurrency guard; correlation_id : UUID, NN — end-to-end trace.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN; completed_at : TIMESTAMPTZ, NULL — current-row history and final preparation time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; One order belongs to one bar and optionally one BAR_TABLE; it has many INPUT_EVENT, ORDER_LINE, and STATION_TICKET rows, and may be matched to reviews.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; External order ID is unique inside establishment + source type until real POS connection scoping is known.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Set preparation_status COMPLETE only when every required active station ticket is complete.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Never hard-delete an operational order.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;">
+          <mxGeometry x="0" y="5711" width="860" height="876" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-15" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;15 · ORDER_LINE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The current version of one item line inside an order, such as two cappuccinos with oat milk.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Workers need the latest preparation details quickly. Earlier received source messages remain in INPUT_EVENT.payload_json, so Version 1 does not need a separate normalized revision table.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; bar_order_id : UUID, FK, NN — line and parent order.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; mapped_menu_item_id : UUID, FK, NULL — internal item when mapping is known; NULL is safer than guessing.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; external_line_id : VARCHAR(200), NN; external_item_id : VARCHAR(200), NULL — source line/item identities.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_item_name : VARCHAR(255), NN — current name received from the source.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; quantity : DECIMAL(10,3), NN; modifiers_json : JSONB, NULL; preparation_notes : TEXT, NULL — current preparation instructions.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_status : VARCHAR(40), NN — ACTIVE, CHANGED, VOIDED, or CANCELLED; is_active : BOOLEAN, NN — whether preparation is still required.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; source_created_at / source_updated_at : TIMESTAMPTZ, NULL; source_version : VARCHAR(80), NULL — source timing/version.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN; version : INTEGER, NN, default 1 — row history and stale-update protection.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many lines belong to one BAR_ORDER; a line optionally maps to MENU_ITEM and may appear in STATION_TICKET_LINE history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; external_line_id is unique inside one order.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Active quantity must be positive. A void/cancellation stops active preparation but does not delete the line.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Update current fields and version in the same transaction that marks the new INPUT_EVENT authoritative.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Menu renames never rewrite source text stored on old input messages or current order evidence.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;">
+          <mxGeometry x="-920" y="6617" width="860" height="818" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-16" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;16 · STATION_TICKET&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The single unit of work shown to one station for one order.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — An order may contain Coffee and Drinks. Splitting it into one ticket per destination gives each station its own queue, acceptance, owner, and completion time while keeping the shared parent order.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; bar_order_id / station_id : UUID, FK, NN — work unit, order, and destination queue.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; current_responsibility_id : UUID, FK, NULL — current/latest owner row for fast 'Finish as Marc' reads.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; current_state : VARCHAR(40), NN — NEW, ACCEPTED, COMPLETED, or CANCELLED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; priority : INTEGER, NULL — reserved; normal Version 1 order is FIFO.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; station_available_at : TIMESTAMPTZ, NN — when it entered the station queue.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; first_accepted_at / completed_at / cancelled_at / last_reopened_at : TIMESTAMPTZ, NULL — important workflow times.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; version : INTEGER, NN, default 1 — prevents two tablets accepting stale queue data.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; correlation_id : UUID, NN; created_at / updated_at : TIMESTAMPTZ, NN — trace and row history.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; state_reason : TEXT, NULL — exceptional explanation; is_required : BOOLEAN, NN, default TRUE — whether it blocks parent completion.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many station tickets belong to one BAR_ORDER and one STATION; each may have ticket lines, responsibility history, and workflow events.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Allow at most one active ticket for the same order and station.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Next means the first eligible NEW ticket ordered by station_available_at, then id. Index those fields for a fast queue read.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Accept next locks and rechecks the displayed ticket/version in one transaction. If stale, accept nothing and refresh; never silently take a later ticket.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; REOPENED is an event that returns COMPLETED to ACCEPTED. CHANGED/OVERDUE/STALE are flags or events; VOIDED belongs to ORDER_LINE.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;">
+          <mxGeometry x="0" y="6617" width="860" height="847" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-17" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;17 · STATION_TICKET_LINE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The link saying which order line, and how much of it, belongs to a station ticket.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — BAR_ORDER contains lines and STATION_TICKET is station work. This bridge records the exact routing result and keeps it understandable even if a routing rule changes later.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN — routing-placement ID.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; station_ticket_id / order_line_id : UUID, FK, NN — destination ticket and source line.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; routing_rule_id : UUID, FK, NULL — rule used; NULL only for controlled manual routing.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; routed_quantity : DECIMAL(10,3), NN — quantity assigned to this station.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; added_at : TIMESTAMPTZ, NN; removed_at : TIMESTAMPTZ, NULL — active period.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; removal_reason : VARCHAR(200), NULL — cancellation, reroute, or correction.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at : TIMESTAMPTZ, NN; correlation_id : UUID, NN — immutable creation and trace.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many placement rows point to one STATION_TICKET, ORDER_LINE, and optionally ROUTING_RULE.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Version 1 permits only one active placement per order line; one employee accepts the whole station ticket, not individual lines.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Ticket, line, rule, and station must describe the same bar/order context.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Close a placement with removed_at instead of deleting it so routing history survives.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;">
+          <mxGeometry x="-920" y="7494" width="860" height="586" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-18" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;18 · TICKET_RESPONSIBILITY&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — The time period during which one employee owns one station ticket.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — The ticket stores its current state, but the system also needs to explain who accepted it and every later reassignment. One interval per owner preserves that history without overwriting Marc when Peter takes over.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; station_ticket_id / employee_id / work_session_id : UUID, FK, NN — interval, ticket, owner, and their open shift.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; tablet_id : UUID, FK, NULL — required for normal worker acceptance; NULL allowed for manager desktop reassignment.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; assigned_by_employee_id : UUID, FK, NULL — manager who reassigned; normal self-acceptance may leave it empty.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; assignment_type : VARCHAR(30), NN — ACCEPTANCE or MANAGER_REASSIGNMENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; identity_method : VARCHAR(40), NN — DEFAULT_WORKER, QUICK_SWITCH_NO_CREDENTIAL, or MANAGER_REASSIGNMENT.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; reason : TEXT, NULL — required for manager reassignment.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; started_at : TIMESTAMPTZ, NN; ended_at : TIMESTAMPTZ, NULL — ownership period; NULL ended_at means current owner.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; start_workflow_event_id : UUID, FK, NN; end_workflow_event_id : UUID, FK, NULL — events that opened/closed the interval.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at : TIMESTAMPTZ, NN; correlation_id : UUID, NN — immutable creation and trace.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many responsibility intervals point to one STATION_TICKET, EMPLOYEE, and WORK_SESSION; TABLET is optional for management recovery.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Only one open responsibility may exist for a ticket.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; The owner must be active and on shift. Named Finish succeeds only for the current owner with an open WorkSession.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Quick switch creates one acceptance interval but does not change the tablet's default assignment.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Reassignment closes the old interval and creates a new one; it never rewrites the original acceptance.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#53995b;strokeWidth=2;">
+          <mxGeometry x="0" y="7494" width="860" height="789" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-19" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;19 · WORKFLOW_EVENT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — An unchangeable timeline entry for something that happened to a station ticket.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — Current state is fast but can be changed. Events are the receipt: they prove how the state was reached and connect an order action to its employee, shift, tablet, station, input message, time, and reason.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; station_ticket_id : UUID, FK, NN — event and affected ticket.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; input_event_id / employee_id / work_session_id / tablet_id / station_id : UUID, FK, NULL — source or actor context when applicable.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; causation_event_id : UUID, FK, NULL — earlier workflow event that directly caused this one.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; event_type : VARCHAR(50), NN — AVAILABLE, ACCEPTED, CHANGED, REASSIGNED, COMPLETED, REOPENED, CANCELLED, and similar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; identity_method : VARCHAR(40), NULL — how the acting worker was identified.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; previous_state / new_state : VARCHAR(40), NULL — state transition.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; reason : TEXT, NULL; metadata_json : JSON, NULL — explanation and safe event-specific details.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; idempotency_key : VARCHAR(255), NN, UQ — repeating the same command cannot create the event twice.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; occurred_at : TIMESTAMPTZ, NN; source_occurred_at : TIMESTAMPTZ, NULL — backend time and optional source time.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; correlation_id : UUID, NN; created_at : TIMESTAMPTZ, NN — trace and immutable insertion time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many events belong to one STATION_TICKET and may point to INPUT_EVENT, EMPLOYEE, WORK_SESSION, TABLET, STATION, or an earlier WORKFLOW_EVENT.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Append only: normal application code may insert but not update/delete events.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Worker Accept/Finish requires a legal state change, active worker, open WorkSession, and registered tablet context.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Index tablet_id + occurred_at so the system can reliably recover the orders recently handled on a tablet.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Current STATION_TICKET state must always be explainable by replaying these events.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#d5e8d4;strokeColor=#53995b;strokeWidth=2;">
+          <mxGeometry x="-920" y="8313" width="860" height="905" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-20" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;20 · AUDIT_EVENT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — An unchangeable record of an administrative, security, configuration, or correction action.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — WORKFLOW_EVENT explains normal ticket life. AUDIT_EVENT separately answers who changed permissions/configuration or performed an exceptional correction, including before/after values and the reason.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id : UUID, FK, NN — audit entry and bar.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; actor_employee_id : UUID, FK, NULL — acting administrator/analyst; NULL only for secure bootstrap/system work.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; action : VARCHAR(80), NN — stable action code such as ROLE_GRANTED or TICKET_REOPENED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; affected_entity_type : VARCHAR(80), NN; affected_entity_id : UUID, NULL — what changed.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; old_values_json / new_values_json : JSON, NULL — safe before/after summaries.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; reason : TEXT, NULL — required for sensitive or corrective actions.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; ip_address : VARCHAR(64), NULL; user_agent : TEXT, NULL — management security context.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; occurred_at : TIMESTAMPTZ, NN; correlation_id : UUID, NN; created_at : TIMESTAMPTZ, NN — time, trace, and insertion.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; metadata_json : JSON, NULL — extra non-secret context.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many audit events belong to one ESTABLISHMENT and optionally point to EMPLOYEE as the actor.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Append only: never update or delete normal audit rows.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Require a reason for reassignment, reopen, replay, and sensitive access changes.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Never place plaintext passwords, PINs, tokens, POS secrets, or unnecessary guest text in audit JSON.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;">
+          <mxGeometry x="0" y="8313" width="860" height="731" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-table-21" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;line-height:1.3;&quot;&gt;&lt;b&gt;21 · REVIEW&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;In simple terms&lt;/b&gt; — One guest rating/comment submitted from a physical table.&lt;/div&gt;&lt;div style=&quot;margin-top:7px;&quot;&gt;&lt;b&gt;Why it exists&lt;/b&gt; — A review can confidently match one order, have several possible matches, or have no reliable match. Storing that uncertainty is safer than inventing an order or blaming the wrong employee.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Columns — what is stored and why&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; id : UUID, PK, NN; establishment_id / bar_table_id : UUID, FK, NN — review, bar, and physical table.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; matched_order_id : UUID, FK, NULL — order only when evidence is good enough.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; overall_rating : SMALLINT, NN — 1 through 5; comment_text : TEXT, NULL — optional approved guest feedback.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; privacy_notice_version : VARCHAR(40), NN — notice shown when submitted.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; submission_key_hash : VARCHAR(255), NN, UQ — prevents duplicate submission without storing the raw QR/submission secret.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; match_status : VARCHAR(30), NN — MATCHED, UNCERTAIN, or UNMATCHED.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; match_method : VARCHAR(40), NULL; match_confidence : DECIMAL(5,4), NULL — evidence type and confidence from 0 to 1.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; submitted_at : TIMESTAMPTZ, NN; status : VARCHAR(30), NN — submission time and ACTIVE/HIDDEN/MODERATED state.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; created_at / updated_at : TIMESTAMPTZ, NN — row history.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;How it connects&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Many reviews belong to one ESTABLISHMENT and BAR_TABLE; each may optionally point to one BAR_ORDER.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;Important decisions and rules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Rating must be 1–5 and confidence 0–1.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; MATCHED requires order, method, and confidence. UNMATCHED requires matched_order_id to be NULL.&lt;/div&gt;&lt;div style=&quot;margin-left:8px;&quot;&gt;&amp;#8226; Do not create a fake UNKNOWN order. Do not automatically attribute uncertain/unmatched feedback to an employee.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=11;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;">
+          <mxGeometry x="-920" y="9248" width="860" height="789" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-header" parent="1" vertex="1" value="&lt;div&gt;&lt;b&gt;END-TO-END DATABASE PROOF OF CONCEPT&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:13px;font-weight:normal;&quot;&gt;One realistic order is followed from setup to review. Each step says what is written, why it is written, and what remains as evidence.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=21;fontStyle=1;fillColor=#2d7600;fontColor=#ffffff;strokeColor=#1f5200;strokeWidth=2;">
+          <mxGeometry x="-920" y="10077" width="1780" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-01" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 1 — Set up one bar before service&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Create ESTABLISHMENT est-01 = Aurora Bar, Europe/Skopje, business-day cutoff 05:00.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Create BAR_TABLE table-07, STATION coffee and drinks, MENU_CATEGORY Coffee and Cocktails, and MENU_ITEM Cappuccino and Mojito.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Create ROUTING_RULE coffee-category → Coffee station and cocktail-category → Drinks station. Elena is recorded as the administrator who configured them; AUDIT_EVENT records the changes.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Create EMPLOYEE Peter, Marc, Elena, and Ana with hashed credentials. ROLE contains WORKER, ADMINISTRATOR, and ANALYST; EMPLOYEE_ROLE grants Peter/Marc WORKER, Elena ADMINISTRATOR, and Ana ANALYST.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Register TABLET tab-coffee and tab-drinks. At this point the system knows the people, permissions, devices, menu, destinations, and customer table, but no one is on shift yet.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="10187" width="1780" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-02" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 2 — Workers log in and tablets receive coverage&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Peter enters his username and PIN on tab-coffee. Marc does the same on tab-drinks.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The backend verifies each EMPLOYEE hash and status, then opens WORK_SESSION ws-peter and ws-marc at 18:00 UTC. An open session means on shift.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; TABLET_STATION_ASSIGNMENT tsa-coffee links tab-coffee + Coffee + Peter + ws-peter. tsa-drinks links tab-drinks + Drinks + Marc + ws-marc.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Peter and Marc are defaults on only one tablet each. Every worker remains allowed to work either station; the assignments describe current coverage, not permanent eligibility.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="10602" width="1780" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-01" parent="1" edge="1" source="codex-doc-poc-01" target="codex-doc-poc-02" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-03" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 3 — A mixed order arrives&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The simulator sends event evt-1001: Table 7 orders two Cappuccinos with oat milk and one Mojito. It carries correlation_id corr-501.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; First insert INPUT_EVENT in-1001 with its idempotency key, payload_json, source time, and received time. If the simulator repeats the same event, the unique key prevents a second effect.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; In one transaction create BAR_ORDER ord-501 linked to table-07 and create ORDER_LINE line-capp plus line-mojito with current names, quantities, modifiers, and source identifiers.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; After the transaction succeeds, INPUT_EVENT becomes PROCESSED and links to ord-501. A failure would leave no half-created tickets.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="10942" width="1780" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-02" parent="1" edge="1" source="codex-doc-poc-02" target="codex-doc-poc-03" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-04" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 4 — Routing creates one work unit for each station&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The Coffee rule sends line-capp to STATION_TICKET ticket-coffee. The Cocktails rule sends line-mojito to ticket-drinks.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; STATION_TICKET_LINE stl-capp links the cappuccino line to ticket-coffee with quantity 2 and remembers the rule used. stl-mojito does the same for Drinks.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Each ticket starts in NEW with station_available_at and version 1. WORKFLOW_EVENT AVAILABLE records when each queue received the work.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The Coffee tablet reads only Coffee NEW tickets and shows the earliest station_available_at/id. The Drinks tablet performs the same query for Drinks.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="11297" width="1780" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-03" parent="1" edge="1" source="codex-doc-poc-03" target="codex-doc-poc-04" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-05" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 5 — Accept next records one owner and one device&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Peter is in storage. Marc is already on shift, so the Coffee tablet temporarily selects Marc and shows Accept next as Marc; Marc does not open a ticket details page.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The request includes the displayed ticket-coffee ID and version. The backend locks and rechecks that it is still the first eligible Coffee ticket.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; In the same transaction, ticket-coffee becomes ACCEPTED, TICKET_RESPONSIBILITY resp-c1 makes Marc the owner under ws-marc and tab-coffee, and WORKFLOW_EVENT ACCEPTED records QUICK_SWITCH_NO_CREDENTIAL.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; tsa-coffee is unchanged, so Peter remains the Coffee tablet default after this one action. If another tablet already accepted the ticket, nothing is accepted and the preview refreshes.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Marc normally accepts ticket-drinks from tab-drinks, creating its own responsibility and ACCEPTED event.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="11652" width="1780" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-04" parent="1" edge="1" source="codex-doc-poc-04" target="codex-doc-poc-05" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-06" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 6 — A source change and a manager reassignment are preserved&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The simulator sends INPUT_EVENT in-1002 changing the cappuccino note to extra hot. Its raw payload remains as new evidence; in-1001 is not changed.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; ORDER_LINE line-capp updates its current note and increments version. WORKFLOW_EVENT CHANGED tells the accepted Coffee work that its instructions changed.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Marc cannot finish Coffee. Elena authenticates as an administrator and reassigns it to Peter with the reason Covering another urgent task.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; resp-c1 receives ended_at. A new TICKET_RESPONSIBILITY resp-c2 begins for Peter under ws-peter; tablet_id may be NULL because the manager acted from desktop.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; WORKFLOW_EVENT REASSIGNED records the workflow change and AUDIT_EVENT records Elena, the required reason, and the old/new owner IDs. Marc's original acceptance remains visible.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="12067" width="1780" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-05" parent="1" edge="1" source="codex-doc-poc-05" target="codex-doc-poc-06" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-07" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 7 — Finish, reopen a mistake, and complete the order&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The Coffee tablet shows Finish as Peter. There is no employee picker at Finish.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; The backend verifies ws-peter is open and resp-c2 is still current, then records WORKFLOW_EVENT COMPLETED and sets ticket-coffee to COMPLETED.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; If that Finish was accidental, workers have no Undo. Elena reopens the ticket from management with a reason: REOPENED returns current state to ACCEPTED, while the original completion event remains.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Peter finishes again and Marc finishes Drinks. When every required STATION_TICKET is COMPLETED, BAR_ORDER ord-501 preparation_status becomes COMPLETE and completed_at is stored.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="12482" width="1780" height="345" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-06" parent="1" edge="1" source="codex-doc-poc-06" target="codex-doc-poc-07" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-08" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 8 — A guest review is stored without guessing&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; A guest at Table 7 submits REVIEW review-501 with rating 5 and an optional comment.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Table and time evidence strongly match ord-501, so matched_order_id = ord-501, match_status = MATCHED, match_method = TABLE_TIME, and confidence = 0.94.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; If the evidence were weak, matched_order_id would stay NULL and status would be UNCERTAIN or UNMATCHED. The system would not create an UNKNOWN order or automatically blame one employee.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; submission_key_hash prevents the same review link from creating duplicate reviews without saving the raw guest secret.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="12852" width="1780" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-07" parent="1" edge="1" source="codex-doc-poc-07" target="codex-doc-poc-08" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-09" parent="1" vertex="1" value="&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;Step 9 — Prove that the history and current state agree&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Queue now: ticket-coffee and ticket-drinks are complete, so neither appears in the active station queue and ord-501 is COMPLETE.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Ownership history: resp-c1 shows Marc first; resp-c2 shows Peter after Elena's reassignment. No earlier row was overwritten.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Ticket timeline: WORKFLOW_EVENT ordered by occurred_at shows AVAILABLE → ACCEPTED → CHANGED → REASSIGNED → COMPLETED → REOPENED → COMPLETED for Coffee.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Tablet-to-order recovery: find WORKFLOW_EVENT rows for tab-coffee, follow station_ticket_id to STATION_TICKET, then bar_order_id to BAR_ORDER ord-501.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; Source proof: INPUT_EVENT in-1001 and in-1002 show exactly what arrived and when. Administrative proof: AUDIT_EVENT shows rule setup, reassignment, and reopen reasons.&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; All 21 tables now have a clear job: current rows answer fast operational questions, while input/workflow/audit rows explain how those answers were reached.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=12;fillColor=#e2f0d9;strokeColor=#70ad47;strokeWidth=2;">
+          <mxGeometry x="-920" y="13192" width="1780" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-poc-edge-08" parent="1" edge="1" source="codex-doc-poc-08" target="codex-doc-poc-09" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6c8ebf;">
+          <mxGeometry relative="1" as="geometry" y="2150" />
+        </mxCell>
+        <mxCell id="codex-doc-future-work" parent="1" vertex="1" value="&lt;div style=&quot;font-size:16px;&quot;&gt;&lt;b&gt;FUTURE WORK&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:6px;&quot;&gt;&amp;#8226; TABLE_QR_TOKEN when reviews are implemented.&lt;/div&gt;&lt;div&gt;&amp;#8226; Report definition, run, recipient, and delivery tables when scheduled reporting is implemented.&lt;/div&gt;&lt;div&gt;&amp;#8226; POS connection and external mapping tables once provider information arrives.&lt;/div&gt;&lt;div&gt;&amp;#8226; AUTH_SESSION plus separate invitation/reset-token tables if individual-device revocation, several simultaneous tokens, or richer authentication history is later required.&lt;/div&gt;&lt;div&gt;&amp;#8226; ORDER_LINE_REVISION if provider behavior or analytics later require normalized field-by-field line history beyond immutable INPUT_EVENT payloads.&lt;/div&gt;&lt;div&gt;&amp;#8226; Optional stronger per-action reauthentication or MFA without changing WorkSession or responsibility history.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=16;fontSize=14;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;">
+          <mxGeometry x="-920" y="13607" width="1780" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-scope-note" parent="1" vertex="1" value="Scope note: This is the minimal 21-table Version 1 model for one bar database. Login fields stay on EMPLOYEE, WORK_SESSION represents being on shift, and signed short-lived client tokens are not database rows. QR token lifecycle, scheduled-report tables, normalized order-line revisions, dedicated authentication-session tables, and provider-specific POS connection/mapping tables remain future modules." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=14;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1;">
+          <mxGeometry x="-920" y="13862" width="1780" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="codex-doc-reading-guide" parent="1" vertex="1" value="&lt;div style=&quot;font-size:18px;&quot;&gt;&lt;b&gt;HOW THE 21 TABLES FIT TOGETHER&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;1. People and permission&lt;/b&gt; — EMPLOYEE is the person/login; ROLE defines a capability; EMPLOYEE_ROLE grants it over time.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;2. Person, shift, device, and station are different facts&lt;/b&gt; — WORK_SESSION says who is on shift. TABLET identifies the device. STATION identifies the queue. TABLET_STATION_ASSIGNMENT says which queue that device currently shows and who its default worker is.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;3. Received evidence is separate from current order state&lt;/b&gt; — INPUT_EVENT keeps what arrived and stops duplicates. BAR_ORDER and ORDER_LINE hold the latest state needed by the app.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;4. Routing is configurable&lt;/b&gt; — MENU_CATEGORY and MENU_ITEM describe current menu structure. ROUTING_RULE sends work to a STATION. STATION_TICKET_LINE records the exact routing result.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;5. Current work is separate from history&lt;/b&gt; — STATION_TICKET is the fast queue row. TICKET_RESPONSIBILITY says who owns it now and previously. WORKFLOW_EVENT is the permanent timeline.&lt;/div&gt;&lt;div style=&quot;margin-top:8px;&quot;&gt;&lt;b&gt;6. Oversight is separate&lt;/b&gt; — AUDIT_EVENT records management/security/configuration decisions. REVIEW records guest feedback and honest match uncertainty.&lt;/div&gt;&lt;div style=&quot;margin-top:10px;&quot;&gt;&lt;b&gt;The main design rule:&lt;/b&gt; update small current-state rows for speed, but append evidence rows so the owner can always ask “what happened, when, where, and by whom?”&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=14;fontSize=13;fillColor=#e3f2fd;strokeColor=#1565c0;strokeWidth=2;">
+          <mxGeometry x="0" y="9248" width="860" height="789" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,657 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Establishment {
+  id                String   @id @default(uuid()) @db.Uuid
+  code              String   @unique @db.VarChar(50)
+  name              String   @db.VarChar(150)
+  ianaTimeZone      String   @map("iana_time_zone") @db.VarChar(100)
+  businessDayCutoff DateTime @map("business_day_cutoff") @db.Time()
+  isActive          Boolean  @default(true) @map("is_active")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+  opensAt           DateTime @map("opens_at") @db.Time(6)
+  closesAt          DateTime @map("closes_at") @db.Time(6)
+
+  employees                Employee[]
+  tablets                  Tablet[]
+  workSessions             WorkSession[]
+  stations                 Station[]
+  tabletStationAssignments TabletStationAssignment[]
+  barTables                BarTable[]
+  menuCategories           MenuCategory[]
+  menuItems                MenuItem[]
+  routingRules             RoutingRule[]
+  inputEvents              InputEvent[]
+  barOrders                BarOrder[]
+  auditEvents              AuditEvent[]
+  reviews                  Review[]
+  sortFields               SortField[]
+
+  @@map("establishment")
+}
+
+model Employee {
+  id                       String    @id @default(uuid()) @db.Uuid
+  establishmentId          String    @map("establishment_id") @db.Uuid
+  employeeNumber           String    @map("employee_number") @db.VarChar(50)
+  username                 String    @unique @db.VarChar(80)
+  firstName                String    @map("first_name") @db.VarChar(100)
+  lastName                 String    @map("last_name") @db.VarChar(100)
+  displayName              String    @map("display_name") @db.VarChar(150)
+  email                    String?   @unique @db.VarChar(254)
+  workerCredentialType     String    @map("worker_credential_type") @db.VarChar(20)
+  workerSecretHash         String    @map("worker_secret_hash") @db.VarChar(255)
+  workerPinLookupHash      String?   @unique @map("worker_pin_lookup_hash") @db.VarChar(64)
+  managementPasswordHash   String?   @map("management_password_hash") @db.VarChar(255)
+  managementAccessStatus   String    @default("NONE") @map("management_access_status") @db.VarChar(30)
+  failedLoginCount         Int       @default(0) @map("failed_login_count")
+  lockedUntil              DateTime? @map("locked_until") @db.Timestamptz()
+  authVersion              Int       @default(1) @map("auth_version")
+  activationTokenHash      String?   @map("activation_token_hash") @db.VarChar(255)
+  activationTokenExpiresAt DateTime? @map("activation_token_expires_at") @db.Timestamptz()
+  resetTokenHash           String?   @map("reset_token_hash") @db.VarChar(255)
+  resetTokenExpiresAt      DateTime? @map("reset_token_expires_at") @db.Timestamptz()
+  lastLoginAt              DateTime? @map("last_login_at") @db.Timestamptz()
+  status                   String    @default("ACTIVE") @db.VarChar(30)
+  createdAt                DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt                DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+
+  employeeRoles                  EmployeeRole[]            @relation("EmployeeRoleEmployee")
+  rolesGranted                   EmployeeRole[]            @relation("EmployeeRoleGrantedBy")
+  workSessions                   WorkSession[]
+  tabletStationAssignments       TabletStationAssignment[]
+  routingRulesCreated            RoutingRule[]
+  ticketResponsibilities         TicketResponsibility[]    @relation("ResponsibilityEmployee")
+  ticketResponsibilitiesAssigned TicketResponsibility[]    @relation("ResponsibilityAssignedBy")
+  workflowEvents                 WorkflowEvent[]
+  auditEventsActed               AuditEvent[]
+  sortFieldAssignments           SortFieldAssignment[]
+
+  @@index([establishmentId])
+  @@map("employee")
+}
+
+model Role {
+  id          String   @id @default(uuid()) @db.Uuid
+  code        String   @unique @db.VarChar(40)
+  name        String   @db.VarChar(100)
+  description String?  @db.Text
+  isActive    Boolean  @default(true) @map("is_active")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz()
+
+  employeeRoles EmployeeRole[]
+
+  @@map("role")
+}
+
+model EmployeeRole {
+  id                  String    @id @default(uuid()) @db.Uuid
+  employeeId          String    @map("employee_id") @db.Uuid
+  roleId              String    @map("role_id") @db.Uuid
+  grantedByEmployeeId String?   @map("granted_by_employee_id") @db.Uuid
+  grantedAt           DateTime  @default(now()) @map("granted_at") @db.Timestamptz()
+  revokedAt           DateTime? @map("revoked_at") @db.Timestamptz()
+  reason              String?   @db.Text
+
+  employee          Employee  @relation("EmployeeRoleEmployee", fields: [employeeId], references: [id])
+  role              Role      @relation(fields: [roleId], references: [id])
+  grantedByEmployee Employee? @relation("EmployeeRoleGrantedBy", fields: [grantedByEmployeeId], references: [id])
+
+  // "At most one active row per (employee, role)" — partial unique index,
+  // added via manual-constraints.sql below (Prisma can't express WHERE).
+  @@index([employeeId])
+  @@index([roleId])
+  @@map("employee_role")
+}
+
+model Tablet {
+  id                  String    @id @default(uuid()) @db.Uuid
+  establishmentId     String    @map("establishment_id") @db.Uuid
+  deviceCode          String    @map("device_code") @db.VarChar(100)
+  displayName         String    @map("display_name") @db.VarChar(100)
+  registrationKeyHash String    @map("registration_key_hash") @db.VarChar(255)
+  status              String    @default("PENDING") @db.VarChar(30)
+  registeredAt        DateTime? @map("registered_at") @db.Timestamptz()
+  lastSeenAt          DateTime? @map("last_seen_at") @db.Timestamptz()
+  revokedAt           DateTime? @map("revoked_at") @db.Timestamptz()
+  revocationReason    String?   @map("revocation_reason") @db.VarChar(200)
+  createdAt           DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt           DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+
+  startedWorkSessions      WorkSession[]             @relation("WorkSessionStartedFromTablet")
+  endedWorkSessions        WorkSession[]             @relation("WorkSessionEndedFromTablet")
+  tabletStationAssignments TabletStationAssignment[]
+  ticketResponsibilities   TicketResponsibility[]
+  workflowEvents           WorkflowEvent[]
+
+  @@unique([establishmentId, deviceCode])
+  @@index([establishmentId])
+  @@map("tablet")
+}
+
+model WorkSession {
+  id                  String    @id @default(uuid()) @db.Uuid
+  establishmentId     String    @map("establishment_id") @db.Uuid
+  employeeId          String    @map("employee_id") @db.Uuid
+  startedFromTabletId String?   @map("started_from_tablet_id") @db.Uuid
+  endedFromTabletId   String?   @map("ended_from_tablet_id") @db.Uuid
+  startIdentityMethod String    @map("start_identity_method") @db.VarChar(40)
+  startedAt           DateTime  @default(now()) @map("started_at") @db.Timestamptz()
+  endedAt             DateTime? @map("ended_at") @db.Timestamptz()
+  endReason           String?   @map("end_reason") @db.VarChar(200)
+  createdAt           DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  correlationId       String    @map("correlation_id") @db.Uuid
+
+  establishment     Establishment @relation(fields: [establishmentId], references: [id])
+  employee          Employee      @relation(fields: [employeeId], references: [id])
+  startedFromTablet Tablet?       @relation("WorkSessionStartedFromTablet", fields: [startedFromTabletId], references: [id])
+  endedFromTablet   Tablet?       @relation("WorkSessionEndedFromTablet", fields: [endedFromTabletId], references: [id])
+
+  tabletStationAssignments TabletStationAssignment[]
+  ticketResponsibilities   TicketResponsibility[]
+  workflowEvents           WorkflowEvent[]
+
+  // "At most one open session per employee" — partial unique index below.
+  @@index([establishmentId])
+  @@index([employeeId])
+  @@map("work_session")
+}
+
+model Station {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  code            String   @db.VarChar(50)
+  name            String   @db.VarChar(100)
+  description     String?  @db.Text
+  displayOrder    Int      @default(0) @map("display_order")
+  isActive        Boolean  @default(true) @map("is_active")
+  queueRevision   Int      @default(0) @map("queue_revision")
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+
+  tabletStationAssignments TabletStationAssignment[]
+  routingRules             RoutingRule[]
+  stationTickets           StationTicket[]
+  workflowEvents           WorkflowEvent[]
+
+  @@unique([establishmentId, code])
+  @@index([establishmentId])
+  @@map("station")
+}
+
+model TabletStationAssignment {
+  id                String    @id @default(uuid()) @db.Uuid
+  establishmentId   String    @map("establishment_id") @db.Uuid
+  tabletId          String    @map("tablet_id") @db.Uuid
+  stationId         String    @map("station_id") @db.Uuid
+  defaultEmployeeId String    @map("default_employee_id") @db.Uuid
+  workSessionId     String    @map("work_session_id") @db.Uuid
+  assignedAt        DateTime  @default(now()) @map("assigned_at") @db.Timestamptz()
+  endedAt           DateTime? @map("ended_at") @db.Timestamptz()
+  endReason         String?   @map("end_reason") @db.VarChar(200)
+  createdAt         DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  correlationId     String    @map("correlation_id") @db.Uuid
+
+  establishment   Establishment @relation(fields: [establishmentId], references: [id])
+  tablet          Tablet        @relation(fields: [tabletId], references: [id])
+  station         Station       @relation(fields: [stationId], references: [id])
+  defaultEmployee Employee      @relation(fields: [defaultEmployeeId], references: [id])
+  workSession     WorkSession   @relation(fields: [workSessionId], references: [id])
+
+  // "One active assignment per tablet" + "one employee active-default on
+  // only one tablet" — partial unique indexes below.
+  @@index([establishmentId])
+  @@index([tabletId])
+  @@index([stationId])
+  @@map("tablet_station_assignment")
+}
+
+model BarTable {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  code            String   @db.VarChar(50)
+  displayName     String   @map("display_name") @db.VarChar(100)
+  isActive        Boolean  @default(true) @map("is_active")
+  notes           String?  @db.Text
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+
+  barOrders BarOrder[]
+
+  @@unique([establishmentId, code])
+  @@index([establishmentId])
+  @@map("bar_table")
+}
+
+model MenuCategory {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  code            String   @db.VarChar(50)
+  name            String   @db.VarChar(100)
+  description     String?  @db.Text
+  isActive        Boolean  @default(true) @map("is_active")
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+
+  menuItems    MenuItem[]
+  routingRules RoutingRule[]
+
+  @@unique([establishmentId, code])
+  @@index([establishmentId])
+  @@map("menu_category")
+}
+
+model MenuItem {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  menuCategoryId  String   @map("menu_category_id") @db.Uuid
+  code            String   @db.VarChar(80)
+  name            String   @db.VarChar(150)
+  description     String?  @db.Text
+  isActive        Boolean  @default(true) @map("is_active")
+  version         Int      @default(1)
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+  unitSalePrice   Decimal? @map("unit_sale_price") @db.Decimal(10, 2)
+  unitCost        Decimal? @map("unit_cost") @db.Decimal(10, 2)
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+  menuCategory  MenuCategory  @relation(fields: [menuCategoryId], references: [id])
+
+  routingRules RoutingRule[]
+  orderLines   OrderLine[]
+
+  @@unique([establishmentId, code])
+  @@index([establishmentId])
+  @@index([menuCategoryId])
+  @@map("menu_item")
+}
+
+model RoutingRule {
+  id                   String    @id @default(uuid()) @db.Uuid
+  establishmentId      String    @map("establishment_id") @db.Uuid
+  menuItemId           String?   @map("menu_item_id") @db.Uuid
+  menuCategoryId       String?   @map("menu_category_id") @db.Uuid
+  destinationStationId String    @map("destination_station_id") @db.Uuid
+  createdByEmployeeId  String    @map("created_by_employee_id") @db.Uuid
+  matchType            String    @map("match_type") @db.VarChar(20)
+  priority             Int
+  isActive             Boolean   @default(true) @map("is_active")
+  validFrom            DateTime  @default(now()) @map("valid_from") @db.Timestamptz()
+  validTo              DateTime? @map("valid_to") @db.Timestamptz()
+  version              Int       @default(1)
+  createdAt            DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt            DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment      Establishment @relation(fields: [establishmentId], references: [id])
+  menuItem           MenuItem?     @relation(fields: [menuItemId], references: [id])
+  menuCategory       MenuCategory? @relation(fields: [menuCategoryId], references: [id])
+  destinationStation Station       @relation(fields: [destinationStationId], references: [id])
+  createdByEmployee  Employee      @relation(fields: [createdByEmployeeId], references: [id])
+
+  stationTicketLines StationTicketLine[]
+
+  // ITEM-xor-CATEGORY enforced in the service layer + CHECK constraint below.
+  @@index([establishmentId])
+  @@index([destinationStationId])
+  @@map("routing_rule")
+}
+
+model InputEvent {
+  id               String    @id @default(uuid()) @db.Uuid
+  establishmentId  String    @map("establishment_id") @db.Uuid
+  barOrderId       String?   @map("bar_order_id") @db.Uuid
+  sourceType       String    @map("source_type") @db.VarChar(30)
+  externalEventId  String?   @map("external_event_id") @db.VarChar(200)
+  idempotencyKey   String    @map("idempotency_key") @db.VarChar(255)
+  eventType        String    @map("event_type") @db.VarChar(50)
+  eventVersion     String?   @map("event_version") @db.VarChar(80)
+  payloadJson      Json      @map("payload_json")
+  sourceOccurredAt DateTime? @map("source_occurred_at") @db.Timestamptz()
+  receivedAt       DateTime  @default(now()) @map("received_at") @db.Timestamptz()
+  processedAt      DateTime? @map("processed_at") @db.Timestamptz()
+  processingStatus String    @default("RECEIVED") @map("processing_status") @db.VarChar(30)
+  failureCode      String?   @map("failure_code") @db.VarChar(100)
+  failureReason    String?   @map("failure_reason") @db.Text
+  retryCount       Int       @default(0) @map("retry_count")
+  correlationId    String    @map("correlation_id") @db.Uuid
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+  barOrder      BarOrder?     @relation(fields: [barOrderId], references: [id])
+
+  workflowEvents WorkflowEvent[]
+
+  @@unique([establishmentId, sourceType, idempotencyKey])
+  @@index([establishmentId])
+  @@index([barOrderId])
+  @@map("input_event")
+}
+
+model BarOrder {
+  id                     String    @id @default(uuid()) @db.Uuid
+  establishmentId        String    @map("establishment_id") @db.Uuid
+  barTableId             String?   @map("bar_table_id") @db.Uuid
+  sourceType             String    @map("source_type") @db.VarChar(30)
+  externalOrderId        String?   @map("external_order_id") @db.VarChar(200)
+  externalCheckReference String?   @map("external_check_reference") @db.VarChar(200)
+  sourceTableReference   String?   @map("source_table_reference") @db.VarChar(150)
+  sourceCreatedAt        DateTime  @map("source_created_at") @db.Timestamptz()
+  receivedAt             DateTime  @default(now()) @map("received_at") @db.Timestamptz()
+  businessDate           DateTime  @map("business_date") @db.Date
+  sourceStatus           String    @map("source_status") @db.VarChar(40)
+  preparationStatus      String    @default("PENDING") @map("preparation_status") @db.VarChar(40)
+  lastSourceVersion      String?   @map("last_source_version") @db.VarChar(80)
+  lastSourceSequence     BigInt?   @map("last_source_sequence")
+  version                Int       @default(1)
+  correlationId          String    @map("correlation_id") @db.Uuid
+  createdAt              DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt              DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+  completedAt            DateTime? @map("completed_at") @db.Timestamptz()
+  sourceComment          String?   @map("source_comment") @db.Text
+  paymentStatus          String    @default("UNPAID") @map("payment_status") @db.VarChar(30) // UNPAID|PAID
+  paidAt                 DateTime? @map("paid_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+  barTable      BarTable?     @relation(fields: [barTableId], references: [id])
+
+  inputEvents          InputEvent[]
+  orderLines           OrderLine[]
+  stationTickets       StationTicket[]
+  reviews              Review[]
+  sortFieldAssignments SortFieldAssignment[]
+
+  @@unique([establishmentId, sourceType, externalOrderId])
+  @@index([establishmentId, businessDate])
+  @@index([barTableId])
+  @@map("bar_order")
+}
+
+model OrderLine {
+  id               String    @id @default(uuid()) @db.Uuid
+  barOrderId       String    @map("bar_order_id") @db.Uuid
+  mappedMenuItemId String?   @map("mapped_menu_item_id") @db.Uuid
+  externalLineId   String    @map("external_line_id") @db.VarChar(200)
+  externalItemId   String?   @map("external_item_id") @db.VarChar(200)
+  sourceItemName   String    @map("source_item_name") @db.VarChar(255)
+  quantity         Decimal   @db.Decimal(10, 3)
+  modifiersJson    Json?     @map("modifiers_json")
+  preparationNotes String?   @map("preparation_notes") @db.Text
+  sourceStatus     String    @default("ACTIVE") @map("source_status") @db.VarChar(40)
+  isActive         Boolean   @default(true) @map("is_active")
+  sourceCreatedAt  DateTime? @map("source_created_at") @db.Timestamptz()
+  sourceUpdatedAt  DateTime? @map("source_updated_at") @db.Timestamptz()
+  sourceVersion    String?   @map("source_version") @db.VarChar(80)
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt        DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+  version          Int       @default(1)
+
+  barOrder       BarOrder  @relation(fields: [barOrderId], references: [id])
+  mappedMenuItem MenuItem? @relation(fields: [mappedMenuItemId], references: [id])
+
+  stationTicketLines StationTicketLine[]
+  reviewIssues       ReviewIssue[]
+
+  @@unique([barOrderId, externalLineId])
+  @@index([barOrderId])
+  @@map("order_line")
+}
+
+model StationTicket {
+  id                      String    @id @default(uuid()) @db.Uuid
+  barOrderId              String    @map("bar_order_id") @db.Uuid
+  stationId               String    @map("station_id") @db.Uuid
+  currentResponsibilityId String?   @unique @map("current_responsibility_id") @db.Uuid
+  currentState            String    @default("NEW") @map("current_state") @db.VarChar(40)
+  priority                Int?
+  stationAvailableAt      DateTime  @default(now()) @map("station_available_at") @db.Timestamptz()
+  firstAcceptedAt         DateTime? @map("first_accepted_at") @db.Timestamptz()
+  completedAt             DateTime? @map("completed_at") @db.Timestamptz()
+  cancelledAt             DateTime? @map("cancelled_at") @db.Timestamptz()
+  lastReopenedAt          DateTime? @map("last_reopened_at") @db.Timestamptz()
+  version                 Int       @default(1)
+  correlationId           String    @map("correlation_id") @db.Uuid
+  createdAt               DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt               DateTime  @updatedAt @map("updated_at") @db.Timestamptz()
+  stateReason             String?   @map("state_reason") @db.Text
+  isRequired              Boolean   @default(true) @map("is_required")
+
+  barOrder BarOrder @relation(fields: [barOrderId], references: [id])
+  station  Station  @relation(fields: [stationId], references: [id])
+  // currentResponsibilityId is a plain column, not a Prisma relation, to
+  // avoid a circular required-field cycle with TicketResponsibility below —
+  // the service layer keeps it in sync.
+
+  stationTicketLines StationTicketLine[]
+  responsibilities   TicketResponsibility[] @relation("TicketResponsibilityTicket")
+  workflowEvents     WorkflowEvent[]
+
+  // "At most one active (NEW/ACCEPTED) ticket per (order, station)" —
+  // partial unique index below.
+  @@index([stationId, currentState, stationAvailableAt, id])
+  @@index([barOrderId])
+  @@map("station_ticket")
+}
+
+model StationTicketLine {
+  id              String    @id @default(uuid()) @db.Uuid
+  stationTicketId String    @map("station_ticket_id") @db.Uuid
+  orderLineId     String    @map("order_line_id") @db.Uuid
+  routingRuleId   String?   @map("routing_rule_id") @db.Uuid
+  routedQuantity  Decimal   @map("routed_quantity") @db.Decimal(10, 3)
+  addedAt         DateTime  @default(now()) @map("added_at") @db.Timestamptz()
+  removedAt       DateTime? @map("removed_at") @db.Timestamptz()
+  removalReason   String?   @map("removal_reason") @db.VarChar(200)
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  correlationId   String    @map("correlation_id") @db.Uuid
+
+  stationTicket StationTicket @relation(fields: [stationTicketId], references: [id])
+  orderLine     OrderLine     @relation(fields: [orderLineId], references: [id])
+  routingRule   RoutingRule?  @relation(fields: [routingRuleId], references: [id])
+
+  // "Only one active placement per order line" — partial unique index below.
+  @@index([stationTicketId])
+  @@index([orderLineId])
+  @@map("station_ticket_line")
+}
+
+model TicketResponsibility {
+  id                   String    @id @default(uuid()) @db.Uuid
+  stationTicketId      String    @map("station_ticket_id") @db.Uuid
+  employeeId           String    @map("employee_id") @db.Uuid
+  workSessionId        String    @map("work_session_id") @db.Uuid
+  tabletId             String?   @map("tablet_id") @db.Uuid
+  assignedByEmployeeId String?   @map("assigned_by_employee_id") @db.Uuid
+  assignmentType       String    @map("assignment_type") @db.VarChar(30)
+  identityMethod       String    @map("identity_method") @db.VarChar(40)
+  reason               String?   @db.Text
+  startedAt            DateTime  @default(now()) @map("started_at") @db.Timestamptz()
+  endedAt              DateTime? @map("ended_at") @db.Timestamptz()
+  startWorkflowEventId String    @unique @map("start_workflow_event_id") @db.Uuid
+  endWorkflowEventId   String?   @unique @map("end_workflow_event_id") @db.Uuid
+  createdAt            DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+  correlationId        String    @map("correlation_id") @db.Uuid
+
+  stationTicket      StationTicket  @relation("TicketResponsibilityTicket", fields: [stationTicketId], references: [id])
+  employee           Employee       @relation("ResponsibilityEmployee", fields: [employeeId], references: [id])
+  assignedByEmployee Employee?      @relation("ResponsibilityAssignedBy", fields: [assignedByEmployeeId], references: [id])
+  workSession        WorkSession    @relation(fields: [workSessionId], references: [id])
+  tablet             Tablet?        @relation(fields: [tabletId], references: [id])
+  startWorkflowEvent WorkflowEvent  @relation("ResponsibilityStartEvent", fields: [startWorkflowEventId], references: [id])
+  endWorkflowEvent   WorkflowEvent? @relation("ResponsibilityEndEvent", fields: [endWorkflowEventId], references: [id])
+
+  // "Only one open responsibility per ticket" — partial unique index below.
+  @@index([stationTicketId])
+  @@index([employeeId])
+  @@map("ticket_responsibility")
+}
+
+model WorkflowEvent {
+  id               String    @id @default(uuid()) @db.Uuid
+  stationTicketId  String    @map("station_ticket_id") @db.Uuid
+  inputEventId     String?   @map("input_event_id") @db.Uuid
+  employeeId       String?   @map("employee_id") @db.Uuid
+  workSessionId    String?   @map("work_session_id") @db.Uuid
+  tabletId         String?   @map("tablet_id") @db.Uuid
+  stationId        String?   @map("station_id") @db.Uuid
+  causationEventId String?   @map("causation_event_id") @db.Uuid
+  eventType        String    @map("event_type") @db.VarChar(50)
+  identityMethod   String?   @map("identity_method") @db.VarChar(40)
+  previousState    String?   @map("previous_state") @db.VarChar(40)
+  newState         String?   @map("new_state") @db.VarChar(40)
+  reason           String?   @db.Text
+  metadataJson     Json?     @map("metadata_json")
+  idempotencyKey   String    @unique @map("idempotency_key") @db.VarChar(255)
+  occurredAt       DateTime  @default(now()) @map("occurred_at") @db.Timestamptz()
+  sourceOccurredAt DateTime? @map("source_occurred_at") @db.Timestamptz()
+  correlationId    String    @map("correlation_id") @db.Uuid
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+
+  stationTicket  StationTicket   @relation(fields: [stationTicketId], references: [id])
+  inputEvent     InputEvent?     @relation(fields: [inputEventId], references: [id])
+  employee       Employee?       @relation(fields: [employeeId], references: [id])
+  workSession    WorkSession?    @relation(fields: [workSessionId], references: [id])
+  tablet         Tablet?         @relation(fields: [tabletId], references: [id])
+  station        Station?        @relation(fields: [stationId], references: [id])
+  causationEvent WorkflowEvent?  @relation("WorkflowEventCausation", fields: [causationEventId], references: [id])
+  causedEvents   WorkflowEvent[] @relation("WorkflowEventCausation")
+
+  responsibilityStarted TicketResponsibility? @relation("ResponsibilityStartEvent")
+  responsibilityEnded   TicketResponsibility? @relation("ResponsibilityEndEvent")
+
+  @@index([stationTicketId, occurredAt])
+  @@index([tabletId, occurredAt])
+  @@map("workflow_event")
+}
+
+model AuditEvent {
+  id                 String   @id @default(uuid()) @db.Uuid
+  establishmentId    String   @map("establishment_id") @db.Uuid
+  actorEmployeeId    String?  @map("actor_employee_id") @db.Uuid
+  action             String   @db.VarChar(80)
+  affectedEntityType String   @map("affected_entity_type") @db.VarChar(80)
+  affectedEntityId   String?  @map("affected_entity_id") @db.Uuid
+  oldValuesJson      Json?    @map("old_values_json")
+  newValuesJson      Json?    @map("new_values_json")
+  reason             String?  @db.Text
+  ipAddress          String?  @map("ip_address") @db.VarChar(64)
+  userAgent          String?  @map("user_agent") @db.Text
+  occurredAt         DateTime @default(now()) @map("occurred_at") @db.Timestamptz()
+  correlationId      String   @map("correlation_id") @db.Uuid
+  createdAt          DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  metadataJson       Json?    @map("metadata_json")
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+  actorEmployee Employee?     @relation(fields: [actorEmployeeId], references: [id])
+
+  @@index([establishmentId, occurredAt])
+  @@index([affectedEntityType, affectedEntityId])
+  @@map("audit_event")
+}
+
+model Review {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  barOrderId      String   @map("bar_order_id") @db.Uuid
+  everythingGood  Boolean  @map("everything_good")
+  submittedAt     DateTime @map("submitted_at") @db.Timestamptz()
+  idempotencyKey  String   @unique @map("idempotency_key") @db.VarChar(255)
+  correlationId   String   @map("correlation_id") @db.Uuid
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+
+  establishment Establishment @relation(fields: [establishmentId], references: [id])
+  barOrder      BarOrder      @relation(fields: [barOrderId], references: [id])
+  issues        ReviewIssue[]
+
+  @@index([establishmentId, submittedAt])
+  @@index([barOrderId])
+  @@map("review")
+}
+
+model ReviewIssue {
+  id             String   @id @default(uuid()) @db.Uuid
+  reviewId       String   @map("review_id") @db.Uuid
+  orderLineId    String?  @map("order_line_id") @db.Uuid
+  externalItemId String   @map("external_item_id") @db.VarChar(200)
+  issueTypes     String[] @map("issue_types")
+  comment        String?  @db.Text
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz()
+
+  review    Review     @relation(fields: [reviewId], references: [id])
+  orderLine OrderLine? @relation(fields: [orderLineId], references: [id])
+
+  @@index([reviewId])
+  @@map("review_issue")
+}
+
+model IdempotencyKey {
+  id              String   @id @default(uuid()) @db.Uuid
+  establishmentId String   @map("establishment_id") @db.Uuid
+  route           String   @db.VarChar(200)
+  key             String   @map("key") @db.VarChar(255)
+  responseStatus  Int      @map("response_status")
+  responseBody    Json?    @map("response_body")
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz()
+
+  @@unique([establishmentId, route, key])
+  @@map("idempotency_key")
+}
+
+model SortField {
+  id                  String   @id @default(uuid()) @db.Uuid
+  establishmentId     String   @map("establishment_id") @db.Uuid
+  label               String   @db.VarChar(50)
+  displayOrder        Int      @default(0) @map("display_order")
+  isActive            Boolean  @default(true) @map("is_active")
+  currentAssignmentId String?  @unique @map("current_assignment_id") @db.Uuid
+  createdAt           DateTime @default(now()) @map("created_at") @db.Timestamptz()
+  updatedAt           DateTime @updatedAt @map("updated_at") @db.Timestamptz()
+
+  establishment Establishment         @relation(fields: [establishmentId], references: [id])
+  assignments   SortFieldAssignment[] @relation("SortFieldAssignmentField")
+
+  @@unique([establishmentId, label])
+  @@index([establishmentId])
+  @@map("sort_field")
+}
+
+model SortFieldAssignment {
+  id                  String    @id @default(uuid()) @db.Uuid
+  sortFieldId         String    @map("sort_field_id") @db.Uuid
+  barOrderId          String    @map("bar_order_id") @db.Uuid
+  assignedAt          DateTime  @default(now()) @map("assigned_at") @db.Timestamptz()
+  readyAt             DateTime? @map("ready_at") @db.Timestamptz()
+  clearedAt           DateTime? @map("cleared_at") @db.Timestamptz()
+  clearedByEmployeeId String?   @map("cleared_by_employee_id") @db.Uuid
+  correlationId       String    @map("correlation_id") @db.Uuid
+  createdAt           DateTime  @default(now()) @map("created_at") @db.Timestamptz()
+
+  sortField         SortField @relation("SortFieldAssignmentField", fields: [sortFieldId], references: [id])
+  barOrder          BarOrder  @relation(fields: [barOrderId], references: [id])
+  clearedByEmployee Employee? @relation(fields: [clearedByEmployeeId], references: [id])
+
+  @@index([sortFieldId])
+  @@index([barOrderId])
+  @@map("sort_field_assignment")
+}
